@@ -1,8 +1,8 @@
-# Customer-Contacts-Python
+# Cleaning customer contact records with Python
 
-A synthetic contact-cleaning demonstration with explicit consent validation, whitespace normalization and conflicting duplicate rejection. The original workbook and notebook remain unchanged. Their provenance and privacy status have not been verified; do not reuse contact details without authorization. The new script deliberately does not read or expose the original contact data.
+I built a small example around a common contact-list problem: cleaning inconsistent names and consent fields without silently merging people whose records disagree. The script trims whitespace, validates consent values and rejects conflicting duplicates. It runs on synthetic records. The provenance and privacy status of the archived workbook and notebook are unverified.
 
-## Reproduce
+## Run the example
 
 Requires Python 3.12; no external dependencies.
 
@@ -11,4 +11,4 @@ python analyse.py
 python -m unittest discover -s tests
 ```
 
-Automated checks run on GitHub Actions. Original exploratory assets are retained.
+GitHub Actions runs the same checks.
